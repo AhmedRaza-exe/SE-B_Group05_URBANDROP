@@ -12,7 +12,7 @@ Theme #2: Streetwear clothing brand (E-commerce)
 ## Links
 
 - **Live website:** https://ahmedraza-exe.github.io/SE-B_Group05_URBANDROP/index.html
-- **Google Form (user feedback):** https://docs.google.com/forms/d/1yMH37CWjWEZ7dv-AphdiR105oLn3xxU2cN4f6uLYFU0/edit#responses
+- **Google Form (user feedback):** https://forms.gle/RcGWsWcbDm8W2WLy5
 - **GitHub repository:** https://github.com/AhmedRaza-exe/SE-B_Group05_URBANDROP
 
 ## What is URBANDROPS?
