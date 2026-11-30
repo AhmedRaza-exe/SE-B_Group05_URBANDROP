@@ -1,115 +1,106 @@
-# URBANDROPS
-
-**A dark, industrial-style streetwear shop where every product drops in a limited run of just 100 pieces.**
-
-This is our group project for Introduction to Information and Communication Technologies (Fall 2026), Assignment 3 + Project.
-Section SE-B, Group 05.
+# UrbanDrop
 
 ## Theme
 
-Theme #2: Streetwear clothing brand (E-commerce)
+**Theme #02: Streetwear clothing brand (E-commerce)**
+
+Urban streetwear drops featuring a dark Obsidian Black (`#0D0D0D`) aesthetic with Signal Orange (`#FF4D00`) and Volt Lime (`#CCFF00`) accents.
 
 ## Links
 
-- **Live website:** https://ahmedraza-exe.github.io/SE-B_Group05_URBANDROP/index.html
-- **Google Form (user feedback):** https://forms.gle/RcGWsWcbDm8W2WLy5
-- **GitHub repository:** https://github.com/AhmedRaza-exe/SE-B_Group05_URBANDROP
+* **Live Website:** https://ahmedraza-exe.github.io/SE-B_Group05_URBANDROP/index.html
 
-## What is URBANDROPS?
+* **GitHub Repository:** https://github.com/AhmedRaza-exe/SE-B_Group05_URBANDROP
 
-URBANDROPS is an online store for streetwear. Each item is released as a "drop" with only 100 pieces available, so once it's gone, it's gone. On the site you can browse men's and women's clothing, save items to a wishlist, add things to your cart, check out, find our stores, track your order, and get help if you're stuck.
+* **Google Form:** https://forms.gle/gJbNgwyCDzfzsoUu7
 
-## Who Built Which Pages
+## Feature Table
 
-Each member built exactly 3 pages. The header, navigation bar and footer are shared by all pages.
+All features across the 15 pages cover all six required categories (**Data & Display**, **Forms & Input**, **State & Memory**, **Interaction**, **Logic & Calculation**, and **Responsive & Accessible**):
 
-| Member | Roll No | Pages |
-|--------|---------|-------|
-| Ahmed Raza | 26I-3079 | Home (`index.html`), About Us (`pages/about.html`), Outfit Lookbook (`pages/lookbook.html`) |
-| Mansoor | [ROLL NO] | Men's Apparel (`pages/mens-catalog.html`), Women's Apparel (`pages/womens-catalog.html`), Product Details (`pages/product-detail.html`) |
-| Sadiqa | 26I-3080 | Cart & Checkout (`pages/cart-checkout.html`), Wishlist (`pages/wishlist.html`), User Profile (`pages/user-profile.html`) |
-| Maheen | [ROLL NO] | Store Locator (`pages/store-locator.html`), Upcoming Drops (`pages/limited-drops.html`), Order Tracker (`pages/order-tracking.html`) |
-| Dua | 26I-3082 | Contact Support (`pages/contact-support.html`), FAQ (`pages/faq.html`), Size Guide & Calculator (`pages/size-guide.html`) |
+| Feature | Category | Page | Member | 
+| ----- | ----- | ----- | ----- | 
+| Dynamic Trending Products Grid (JS array rendering) | Data & Display | Home Page (`index.html`) | Ahmed Raza (`26i-3079`) | 
+| Editorial Lookbook Gallery & Outfit Breakdown | Data & Display | Lookbook (`pages/lookbook.html`) | Ahmed Raza (`26i-3079`) | 
+| Newsletter Subscription Form with Live Email Validation | Forms & Input | Home Page (`index.html`) | Ahmed Raza (`26i-3079`) | 
+| Persistent Cart Badge & Outfit Cart Sync (`localStorage`) | State & Memory | Home / Lookbook (`index.html`, `pages/lookbook.html`) | Ahmed Raza (`26i-3079`) | 
+| Interactive Lookbook Outfit Modal & Size Selector | Interaction | Lookbook (`pages/lookbook.html`) | Ahmed Raza (`26i-3079`) | 
+| Outfit Bundle Total & Cart Item Tally Calculation | Logic & Calculation | Lookbook (`pages/lookbook.html`) | Ahmed Raza (`26i-3079`) | 
+| Responsive Split-Panel Layout, Keyboard Focus & Mobile Drawer | Responsive & Accessible | Home / About Us / Lookbook | Ahmed Raza (`26i-3079`) | 
+| Dynamic Men's & Unisex Catalog with Category Filter & Sort | Data & Display | Men's Catalog (`pages/mens-catalog.html`) | Maheen Adil (`26i-3081`) | 
+| Dynamic Product Detail View & Specification Loader | Data & Display | Product Detail (`pages/product-detail.html`) | Maheen Adil (`26i-3081`) | 
+| Body Measurement Input Form with Validation | Forms & Input | Interactive Size & Fit Guide (`pages/size-guide.html`) | Maheen Adil (`26i-3081`) | 
+| Selected Size & Fit Preference Persistence (`localStorage`) | State & Memory | Product Detail / Size Guide (`pages/product-detail.html`, `pages/size-guide.html`) | Maheen Adil (`26i-3081`) | 
+| Interactive Size Pill Selector & Fit Tabs | Interaction | Product Detail (`pages/product-detail.html`) | Maheen Adil (`26i-3081`) | 
+| Interactive Size & Fit Recommendation Calculator | Logic & Calculation | Interactive Size & Fit Guide (`pages/size-guide.html`) | Maheen Adil (`26i-3081`) | 
+| Vertical Stacked Mobile Measurement Layout & Scaled Typography | Responsive & Accessible | Men's Catalog / Product Detail / Size Guide | Maheen Adil (`26i-3081`) | 
+| Dynamic Women's Streetwear Catalog & Filtering | Data & Display | Women's Catalog (`pages/womens-catalog.html`) | Sadiqa Batool (`26I-3080`) | 
+| Checkout Shipping & Payment Form with Live Field Validation | Forms & Input | Cart & Checkout (`pages/cart-checkout.html`) | Sadiqa Batool (`26I-3080`) | 
+| Order Tracking Lookup Form (`#UD-1042` format & error state) | Forms & Input | Order Tracking (`pages/order-tracking.html`) | Sadiqa Batool (`26I-3080`) | 
+| Persistent Shopping Cart & Order History Storage (`localStorage`) | State & Memory | Cart & Checkout / Order Tracking | Sadiqa Batool (`26I-3080`) | 
+| Interactive Quantity Stepper, Item Removal & Order Status Stepper | Interaction | Cart & Checkout / Order Tracking | Sadiqa Batool (`26I-3080`) | 
+| Promo Code Validator (`URBAN10`) & Dynamic Cart Subtotal/Discount Calculation | Logic & Calculation | Cart & Checkout (`pages/cart-checkout.html`) | Sadiqa Batool (`26I-3080`) | 
+| Responsive Checkout Summary & Mobile Order Timeline | Responsive & Accessible | Women's Catalog / Cart & Checkout / Order Tracking | Sadiqa Batool (`26I-3080`) | 
+| Limited Drops Archive & Exclusive Batch Cards (JS-rendered) | Data & Display | Limited Drops (`pages/limited-drops.html`) | Dua Maqsood (`26I-3082`) | 
+| Pre-Order Drop Alert Notification Form with Email Validation | Forms & Input | Limited Drops (`pages/limited-drops.html`) | Dua Maqsood (`26I-3082`) | 
+| Saved Wishlist Items & Member Points Persistence (`localStorage`) | State & Memory | Wishlist & Profile (`pages/wishlist.html`, `pages/user-profile.html`) | Dua Maqsood (`26I-3082`) | 
+| Live Drop Countdown Timer & Size Selection Modal with Cancel/Undo | Interaction | Limited Drops / Wishlist (`pages/limited-drops.html`, `pages/wishlist.html`) | Dua Maqsood (`26I-3082`) | 
+| VIP Rewards Tier & Points Progress Bar Calculation | Logic & Calculation | User Profile & Rewards (`pages/user-profile.html`) | Dua Maqsood (`26I-3082`) | 
+| Responsive Wishlist Grid & Mobile Countdown Display | Responsive & Accessible | Limited Drops / Profile & Rewards / Wishlist | Dua Maqsood (`26I-3082`) | 
+| Dynamic Pop-Up Store Directory with City Filter & Empty-City State | Data & Display | Store Locator (`pages/store-locator.html`) | Mansoor Ashiq (`26i-3078`) | 
+| Customer Support & Contact Form with Inline Error Feedback | Forms & Input | Contact Us (`pages/contact-support.html`) | Mansoor Ashiq (`26i-3078`) | 
+| Submitted Support Ticket & Preferred Store City Persistence (`localStorage`) | State & Memory | Contact Us / Store Locator | Mansoor Ashiq (`26i-3078`) | 
+| Expandable/Collapsible FAQ Accordion with Visual Toggle Icons | Interaction | FAQ & Shipping Policy (`pages/faq.html`) | Mansoor Ashiq (`26i-3078`) | 
+| Live Store Open/Closed Status & Shipping Estimate Logic | Logic & Calculation | Store Locator / FAQ (`pages/store-locator.html`, `pages/faq.html`) | Mansoor Ashiq (`26i-3078`) | 
+| Mobile-Friendly Accordion, Store Cards & Accessible Form Labels | Responsive & Accessible | Store Locator / FAQ / Contact Us | Mansoor Ashiq (`26i-3078`) | 
 
-## Features
+## Contribution Table
 
-Every member has at least one feature from each of the 6 categories:
-Data & Display, Forms & Input, State & Memory, Interaction, Logic & Calculation, and Responsive & Accessible.
+| Name | Roll No | Pages Built | Features Built | 
+| ----- | ----- | ----- | ----- | 
+| **Ahmed Raza** | `26i-3079` | Home Page (`index.html`), About Us & Brand Story (`pages/about.html`), Lookbook / Style Gallery (`pages/lookbook.html`) | Dynamic trending product grid, editorial lookbook gallery, interactive outfit breakdown modal with size selector and bundle calculation, live newsletter email validation, persistent cart badge (`localStorage`), and unified responsive header/footer navigation. | 
+| **Maheen Adil** | `26i-3081` | Men's & Unisex Apparel Catalog (`pages/mens-catalog.html`), Product Detail Page (`pages/product-detail.html`), Interactive Size & Fit Guide (`pages/size-guide.html`) | Dynamic men's catalog with filtering/sorting, data-driven product detail specifications, interactive size selector, body measurement form with validation, size/fit recommendation calculator, and responsive vertical measurement layout. | 
+| **Sadiqa Batool** | `26I-3080` | Women's Streetwear Catalog (`pages/womens-catalog.html`), Shopping Cart & Checkout (`pages/cart-checkout.html`), Order Tracking & Status Lookup (`pages/order-tracking.html`) | Dynamic women's catalog, persistent cart and checkout flow, promo code validation (`URBAN10`) with subtotal/discount calculation, order tracking lookup with format guidance (`#UD-1042`), and interactive order status timeline. | 
+| **Dua Maqsood** | `26I-3082` | Limited Drops & Pre-Orders (`pages/limited-drops.html`), User Profile & Member Rewards (`pages/user-profile.html`), Wishlist & Saved Items (`pages/wishlist.html`) | Live drop countdown timer, pre-order alert sign-up with validation, persistent wishlist with Move-to-Cart modal (including Cancel & Undo controls), and gamified VIP rewards tier progress calculator. | 
+| **Mansoor Ashiq** | `26i-3078` | Pop-Up Store Locator (`pages/store-locator.html`), FAQ & Shipping Policy (`pages/faq.html`), Contact Us & Support Form (`pages/contact-support.html`) | Filterable pop-up store locator with city empty-state handling and store hours, interactive FAQ accordion with expand/collapse indicators, and customer support contact form with inline field-level error validation. | 
 
-| Feature | Category | Page | Member |
-|---------|----------|------|--------|
-| Trending products shown from a JavaScript array | Data & Display | `index.html` | Ahmed Raza |
-| Newsletter sign-up form that checks your email | Forms & Input | `index.html` | Ahmed Raza |
-| Cart count in the header that stays after reload (localStorage) | State & Memory | Shared Header | Ahmed Raza |
-| Pop-up that breaks down each item in an outfit | Interaction | `pages/lookbook.html` | Ahmed Raza |
-| Outfit total with bundle discount | Logic & Calculation | `pages/lookbook.html` | Ahmed Raza |
-| Mobile menu (hamburger) and light/dark mode that is remembered | Responsive & Accessible | Shared Navbar | Ahmed Raza |
-| Product grid with category filter | Data & Display | `pages/mens-catalog.html` | Mansoor |
-| Price slider and size filter | Forms & Input | `pages/mens-catalog.html` | Mansoor |
-| Recently viewed products list that is saved | State & Memory | `pages/product-detail.html` | Mansoor |
-| Image gallery with thumbnails and zoom | Interaction | `pages/product-detail.html` | Mansoor |
-| Stock counter with low-stock warning | Logic & Calculation | `pages/product-detail.html` | Mansoor |
-| High-contrast mode and clear keyboard focus outlines | Responsive & Accessible | `pages/womens-catalog.html` | Mansoor |
-| Cart items table and order summary | Data & Display | `pages/cart-checkout.html` | Sadiqa |
-| Shipping address and card payment form with checks | Forms & Input | `pages/cart-checkout.html` | Sadiqa |
-| Cart and wishlist saved across pages (localStorage) | State & Memory | `pages/wishlist.html` | Sadiqa |
-| Pop-up message when an item moves from wishlist to cart | Interaction | `pages/wishlist.html` | Sadiqa |
-| Promo code (URBAN10) and shipping cost calculator | Logic & Calculation | `pages/cart-checkout.html` | Sadiqa |
-| Clear form error messages and ARIA focus handling | Responsive & Accessible | `pages/user-profile.html` | Sadiqa |
-| Store list with map cards | Data & Display | `pages/store-locator.html` | Maheen |
-| City search and distance filter | Forms & Input | `pages/store-locator.html` | Maheen |
-| Live countdown to the next drop and saved drops | State & Memory | `pages/limited-drops.html` | Maheen |
-| Animated order status steps | Interaction | `pages/order-tracking.html` | Maheen |
-| Delivery date estimate and tracking progress | Logic & Calculation | `pages/order-tracking.html` | Maheen |
-| ARIA landmarks and layouts that fit mobile screens | Responsive & Accessible | `pages/store-locator.html` | Maheen |
-| FAQ accordion with category search | Data & Display | `pages/faq.html` | Dua |
-| Support ticket form with input masking | Forms & Input | `pages/contact-support.html` | Dua |
-| Support ticket history that is saved (localStorage) | State & Memory | `pages/contact-support.html` | Dua |
-| Size recommendation pop-up | Interaction | `pages/size-guide.html` | Dua |
-| cm to inches converter | Logic & Calculation | `pages/size-guide.html` | Dua |
-| Collapsible accordions on mobile and high-contrast text | Responsive & Accessible | `pages/faq.html` | Dua |
-
-## Who Did What
-
-| Name | Roll No | Pages Built | Features Built |
-|------|---------|-------------|----------------|
-| Ahmed Raza | 26I-3079 | Home, About Us, Outfit Lookbook | Trending grid, newsletter form, cart badge, outfit pop-up, bundle discount, mobile menu and dark mode |
-| Mansoor | [ROLL NO] | Men's Apparel, Women's Apparel, Product Details | Product grid and filter, price and size filter, recently viewed, image gallery, stock alert, high-contrast mode |
-| Sadiqa | 26I-3080 | Cart & Checkout, Wishlist, User Profile | Cart table, checkout form, saved cart and wishlist, wishlist toast, promo code and shipping calculator, accessible form errors |
-| Maheen | [ROLL NO] | Store Locator, Upcoming Drops, Order Tracker | Store list and map, city search, drop countdown, status animation, delivery estimate, responsive layouts |
-| Dua | 26I-3082 | Contact Support, FAQ, Size Guide & Calculator | FAQ accordion, support form, saved tickets, size pop-up, unit converter, mobile accordions |
-
-## Built With
-
-- HTML5
-- Bootstrap 5.3 (the only framework we used)
-- Our own CSS in `css/style.css`
-- Plain JavaScript in `js/main.js`
-
-## AI Disclosure
-
-- **Code:** We used Antigravity CLI for all AI-assisted coding. The unedited chat logs are saved in `docs/ai-logs/<roll-number>/session-0X.md`.
-- **Images:** The product photos, textures and lookbook pictures were made with Antigravity itself.
-
-## Folder Structure
+## Repository Structure
 
 ```
 SE-B_Group05_URBANDROP/
-├── index.html              (home page)
-├── README.md
-├── pages/                  (all other pages)
+├── index.html
+├── pages/
+│   ├── about.html
+│   ├── lookbook.html
+│   ├── mens-catalog.html
+│   ├── product-detail.html
+│   ├── size-guide.html
+│   ├── womens-catalog.html
+│   ├── cart-checkout.html
+│   ├── order-tracking.html
+│   ├── limited-drops.html
+│   ├── user-profile.html
+│   ├── wishlist.html
+│   ├── store-locator.html
+│   ├── faq.html
+│   └── contact-support.html
 ├── css/
-│   └── style.css           
 ├── js/
-│   └── main.js
 ├── images/
-└── docs/
-    ├── Prototype_and_Feedback_Report.pdf
-    ├── prototype-photos/
-    ├── feedback-photos/
-    └── ai-logs/<roll-number>/
+├── docs/
+│   ├── Prototype_and_Feedback_Report.pdf
+│   ├── prototype-photos/
+│   ├── feedback-photos/
+│   └── ai-logs/
+│       ├── 26i-3078/
+│       ├── 26i-3079/
+│       ├── 26i-3080/
+│       ├── 26i-3081/
+│       └── 26i-3082/
+└── README.md
+
 ```
 
-## Teamwork on GitHub
+## AI Image Disclosure
 
-Each member worked on their own branch, named after their roll number. Changes were merged into `main` through pull requests that another member reviewed.
+Visual assets on this website (including the hero banners, lookbook photography, studio imagery, and apparel visuals) were generated/assisted using **Gemini** and **Midjourney** and are disclosed on the website footer and in `docs/Prototype_and_Feedback_Report.pdf`.
